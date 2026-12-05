@@ -100,7 +100,7 @@ const SITE: &str = "https://concatapp.com";
 /// Concat's home on the web: its library and its forum.
 const HOME: &str = "https://concatapp.com/";
 /// The repository: the code, the issues, the releases.
-pub const REPOSITORY: &str = "https://github.com/jub0t/Concat";
+pub const REPOSITORY: &str = "https://github.com/tana0122-ux/ClipFlow";
 
 /// Where each of the launch screen's links goes, by the name the screen
 /// sends. One table, so a moved page is one line here. Every address is a
@@ -115,7 +115,7 @@ pub fn link(name: &str) -> Option<String> {
         // The gradient card: Concat's home on the web.
         "website" => HOME.to_owned(),
         // The invite the README carries.
-        "discord" => "https://discord.gg/DVuPfpXfqP".to_owned(),
+        "discord" => "https://discord.gg/V8YSwyu3b".to_owned(),
         // The notes for the release this build is, under the tag the
         // release workflow pushes.
         "release-notes" => format!("{REPOSITORY}/releases/tag/v{}", env!("CARGO_PKG_VERSION")),

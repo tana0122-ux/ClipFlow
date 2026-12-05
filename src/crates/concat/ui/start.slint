@@ -1834,13 +1834,7 @@ component WideHome inherits Rectangle {
 
             Rectangle { vertical-stretch: 1; }
 
-            if side.news: NewsCard {
-                height: side.news-h;
-                small: true;
-                title: I18n.t("start.onTheWeb");
-                note: I18n.t("start.onTheWebNote");
-                clicked => { root.link("website"); }
-            }
+
 
             VerticalLayout {
                 padding-top: 4px;
@@ -2146,13 +2140,7 @@ component NarrowHome inherits Rectangle {
 
             Rectangle { height: 32px; }
 
-            NewsCard {
-                height: 150px;
-                compact: true;
-                title: I18n.t("start.onTheWeb");
-                note: I18n.t("start.onTheWebNote");
-                clicked => { root.link("website"); }
-            }
+            
 
             Rectangle { height: 12px; }
 
