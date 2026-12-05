@@ -91,11 +91,6 @@ Name: "hungarian"; MessagesFile: "compiler:Languages\Hungarian.isl"
 Name: "farsi"; MessagesFile: "languages\Farsi.isl"
 Name: "arabic"; MessagesFile: "languages\Arabic.isl"
 Name: "thai"; MessagesFile: "languages\Thai.isl"
-Name: "bengali"; MessagesFile: "languages\Bengali.isl"
-Name: "hindi"; MessagesFile: "languages\Hindi.isl"
-Name: "indonesian"; MessagesFile: "languages\Indonesian.isl"
-Name: "urdu"; MessagesFile: "languages\Urdu.isl"
-Name: "vietnamese"; MessagesFile: "languages\Vietnamese.isl"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
